@@ -1,3 +1,3 @@
 def hello():
-    return "hi"
+    return "hello"
 def bye(): return 1
